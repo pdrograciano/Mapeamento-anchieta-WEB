@@ -1,0 +1,40 @@
+{
+  "points": [
+    {
+      "name": "Prédio 1",
+      "latitude": -23.2144127,
+      "longitude": -46.8915338,
+      "osm": "449951456"
+    },
+    {
+      "name": "Prédio 2",
+      "latitude": -23.2128572,
+      "longitude": -46.8929409,
+      "osm": "449951460"
+    },
+    {
+      "name": "Prédio 3",
+      "latitude": -23.2139519,
+      "longitude": -46.8928975,
+      "osm": "449951461"
+    },
+    {
+      "name": "Prédio 4",
+      "latitude": -23.2145282,
+      "longitude": -46.8934643,
+      "osm": "449951463"
+    },
+    {
+      "name": "Prédio Administrativo",
+      "latitude": -23.2137973,
+      "longitude": -46.8920637,
+      "osm": "449951458"
+    },
+    {
+      "name": "Anfiteatro",
+      "latitude": -23.2153299,
+      "longitude": -46.8911682,
+      "osm": "449951464"
+    }
+  ]
+}
